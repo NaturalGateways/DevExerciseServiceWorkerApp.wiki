@@ -2,14 +2,6 @@
 
 ## Planned Sessions
 
-### Session 1: API Fetch
-
-Change to make the example app fetch the list data from http://files.naturalgateways.com/ServiceWorker/Jobs.json instead of using hardcoded data.
-
-* Services framework
-* API and HTTP service
-* HTTP optimisations
-
 ### Session 2: Missing placeholder for profile icons
 
 Change to show an SVG image when a profile icon is missing. Thus showing a technique to render SVG images to PNG image to use in the app.
@@ -42,3 +34,13 @@ Implement data driven forms. Create a form in Forms.IO and implement an editor o
 
 * Add on-demand downloading of the form
 * Implement forms UI to show task details
+
+## Past Sessions
+
+### Session 1: API Fetch
+
+Change to make the example app fetch the list data from http://files.naturalgateways.com/ServiceWorker/Jobs.json instead of using hardcoded data.
+
+* Services framework
+* API and HTTP service
+* HTTP optimisations
