@@ -2,7 +2,15 @@
 
 ## Planned Sessions
 
-### Session 3: Implement logging
+### Session 3: Initial tabbed UI
+
+Add tabbed UI with initial system and debug tabs
+
+* Add tabbed UI to main page
+* Add system menu with generic list managers
+* Add debug menu what only shows in debug mode
+
+### Session 4: Implement logging
 
 Add logging framework.
 
@@ -10,7 +18,7 @@ Add logging framework.
 * Add settings/admin UI
 * Add logs viewer
 
-### Session 4: Implement opening a job
+### Session 5: Implement opening a job
 
 Add initial UI for opening a job and returning to the list.
 
@@ -18,7 +26,7 @@ Add initial UI for opening a job and returning to the list.
 * Add contact header
 * Add task details
 
-### Session 5: Forms.IO Integration
+### Session 6: Forms.IO Integration
 
 Implement data driven forms. Create a form in Forms.IO and implement an editor on the app.
 
