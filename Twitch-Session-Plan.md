@@ -2,16 +2,6 @@
 
 ## Planned Sessions
 
-### Session 2: Missing placeholder for profile icons
-
-Change to show an SVG image when a profile icon is missing. Thus showing a technique to render SVG images to PNG image to use in the app.
-
-* Add main database
-* Add file manager
-* Add image manager
-* Add SVG renderer
-* Implement missing profile icon
-
 ### Session 3: Implement logging
 
 Add logging framework.
@@ -44,3 +34,13 @@ Change to make the example app fetch the list data from http://files.naturalgate
 * Services framework
 * API and HTTP service
 * HTTP optimisations
+
+### Session 2: Missing placeholder for profile icons
+
+Change to show an SVG image when a profile icon is missing. Thus showing a technique to render SVG images to PNG image to use in the app.
+
+* Add main database (not needed on stream)
+* Add file manager
+* Add SVG manager
+* Add SVG renderer
+* Implement missing profile icon
