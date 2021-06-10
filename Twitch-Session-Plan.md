@@ -2,14 +2,6 @@
 
 ## Planned Sessions
 
-### Session 3: Initial tabbed UI
-
-Add tabbed UI with initial system and debug tabs
-
-* Add tabbed UI to main page
-* Add system menu with generic list managers
-* Add debug menu what only shows in debug mode
-
 ### Session 4: Implement logging
 
 Add logging framework.
@@ -52,3 +44,11 @@ Change to show an SVG image when a profile icon is missing. Thus showing a techn
 * Add SVG manager
 * Add SVG renderer
 * Implement missing profile icon
+
+### Session 3: Initial tabbed UI
+
+Add tabbed UI with initial system and debug tabs
+
+* Add tabbed UI to main page
+* Add system menu with generic list managers
+* Add debug menu what only shows in debug mode
