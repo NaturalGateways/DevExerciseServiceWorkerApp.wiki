@@ -2,14 +2,6 @@
 
 ## Planned Sessions
 
-### Session 4: Implement logging
-
-Add logging framework.
-
-* Add logging database
-* Add settings/admin UI
-* Add logs viewer
-
 ### Session 5: Implement opening a job
 
 Add initial UI for opening a job and returning to the list.
@@ -52,3 +44,11 @@ Add tabbed UI with initial system and debug tabs
 * Add tabbed UI to main page
 * Add system menu with generic list managers
 * Add debug menu what only shows in debug mode
+
+### Session 4: Implement logging
+
+Add logging framework.
+
+* Add logging database
+* Add settings/admin UI
+* Add logs viewer
