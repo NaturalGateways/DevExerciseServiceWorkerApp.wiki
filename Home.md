@@ -4,7 +4,7 @@ This is an example app for live coding Twitch broadcasts.
 
 ## Links
 
-**Twitch:** https://www.twitch.tv/stevenaturalgateways
+**Twitch:** https://www.twitch.tv/SteveMooreNG
 
 ## Documentation
 
